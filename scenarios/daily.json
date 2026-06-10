@@ -1,0 +1,7 @@
+[
+  {"t":   0, "action": "add",  "n": 3, "services": "pose,gesture",
+              "_comment": "日常情境：3 位使用者，負載在可承載範圍內"},
+  {"t":  30, "action": "mark", "label": "baseline_start"},
+  {"t": 300, "action": "mark", "label": "experiment_end"},
+  {"t": 310, "action": "quit"}
+]

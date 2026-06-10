@@ -1,0 +1,13 @@
+# AR Emulator + Experiment Control
+requests
+websockets
+grpcio
+grpcio-tools
+
+# Bench (W(i,c,j) profiling)
+Pillow
+
+# Plot (plot_trace.py / plot_compare.py)
+pandas
+matplotlib
+numpy

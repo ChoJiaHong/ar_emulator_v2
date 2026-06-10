@@ -1,0 +1,12 @@
+[
+  {"t":   0,  "action": "add",  "n": 3, "services": "pose,gesture",
+               "_comment": "節點故障情境：穩定運行後手動 kubectl cordon，腳本打標記"},
+  {"t":  30,  "action": "mark", "label": "baseline_stable"},
+  {"t":  60,  "action": "mark", "label": "node_fail_MANUAL",
+               "_comment": "在此時間點執行 kubectl cordon <node>，Monitor 會通知 Controller"},
+  {"t": 180,  "action": "mark", "label": "recovery_window"},
+  {"t":  240, "action": "mark", "label": "node_recover_MANUAL",
+               "_comment": "在此時間點執行 kubectl uncordon <node>"},
+  {"t": 360,  "action": "mark", "label": "experiment_end"},
+  {"t": 370,  "action": "quit"}
+]

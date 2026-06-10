@@ -1,0 +1,19 @@
+# === 忽略 Python 快取與環境 ===
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# === 忽略 Log 檔案 ===
+*.log
+logs/
+log/
+*.csv
+*.png
+
+# === 忽略作業系統及 IDE 暫存檔 ===
+.DS_Store
+.vscode/
+.idea/

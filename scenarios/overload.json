@@ -1,0 +1,12 @@
+[
+  {"t":   0, "action": "add",  "n": 1, "services": "pose,gesture",
+              "_comment": "人數過多情境：每 30 秒加一人，直到超載"},
+  {"t":  30, "action": "add",  "n": 1, "services": "pose,gesture"},
+  {"t":  60, "action": "add",  "n": 1, "services": "pose,gesture"},
+  {"t":  90, "action": "add",  "n": 1, "services": "pose,gesture"},
+  {"t": 120, "action": "add",  "n": 1, "services": "pose,gesture"},
+  {"t": 150, "action": "add",  "n": 1, "services": "pose,gesture"},
+  {"t": 180, "action": "mark", "label": "overload_phase"},
+  {"t": 300, "action": "mark", "label": "experiment_end"},
+  {"t": 310, "action": "quit"}
+]
